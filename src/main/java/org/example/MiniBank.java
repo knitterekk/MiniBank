@@ -1,4 +1,4 @@
-package org.example; // Lub com.example.sevice - zależy jak nazwałeś pakiet przy tworzeniu projektu
+package org.example;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -7,7 +7,12 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class MiniBank {
 
 
-    public MiniBank() {
+    public MiniBank(TransferService transferService) {
+//        transferService.transfer(1, 2, 100.0);
+//        transferService.transfer(2, 3, 9000.0);
+//        transferService.transfer(3, 4, 10.0);
+//        transferService.transfer(4, 1, 10.0);
+//        transferService.transfer(1, 2, -100.0);
 
 
     }
